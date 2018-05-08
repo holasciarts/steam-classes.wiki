@@ -1,0 +1,1 @@
+More resources to build sculptures using our modular Automata system at https://github.com/holasciarts/automata
