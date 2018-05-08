@@ -1,0 +1,7 @@
+We are using this github repository to document some class ideas and resources. These classes have been taught in the Scientific Arts department at Heart of Los Angeles a non-profit organization that provides arts, science, and athletic programs to underserved youth in Los Angeles, California.
+
+Feel free to copy, use, modify and redistribute any of these materials.
+
+If you have questions or suggestions you can contact us on github or at ftobon@heartofla.org
+
+Happy Making!
