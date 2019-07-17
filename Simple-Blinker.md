@@ -6,7 +6,7 @@ Probably the most basic circuit you can build. We designed this circuit board wi
 
 
 
-**Materials
+**Materials**
 * Copper circuit board
 * Paper clips
 * Tactile pushbuttons
