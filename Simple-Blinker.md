@@ -17,3 +17,8 @@ Probably the most basic circuit you can build. We designed this circuit board wi
 
 **Files**
 * [SVG for carving](https://github.com/holasciarts/steam-classes/blob/master/svg-files/simple-blinker/simple-blinker.svg)
+
+**Completed project:**
+
+
+![](https://github.com/holasciarts/steam-classes/blob/master/images/simple-blinker/simple-blinker-solder.jpeg)
