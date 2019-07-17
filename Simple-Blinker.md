@@ -16,4 +16,4 @@ Probably the most basic circuit you can build. We designed this circuit board wi
 * Coin cell batteries
 
 **Files**
-* [SVG for carving](https://github.com/holasciarts/steam-classes/raw/master/svg-files/simple-blinker/simple-blinker.svg)
+* [SVG for carving](https://github.com/holasciarts/steam-classes/blob/master/svg-files/simple-blinker/simple-blinker.svg)
