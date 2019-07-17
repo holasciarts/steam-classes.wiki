@@ -44,17 +44,17 @@ Additionally these components can be shared but are also required:
 
 **Motor Mount**
 
-If you have the resources you may choose to make this part with your students. Since it's reusable from class to class we have chosen to make it ahead of time. The main triangle is 1/8" hardboard MDF and the square is 1/4 inch plywood. The center hole allows the motor axle to spin freely and the 4 outside holes match the motor bracket (you might have to change this according to your particular motor). [PDF download of the motor mount plans](https://github.com/ftobon/steam-classes/raw/master/images/air-sled/air-sled-motor-mount.pdf).
-![motor mount](https://raw.githubusercontent.com/ftobon/steam-classes/master/images/air-sled/air-sled-motor-mount.jpg)
-![motor mount](https://raw.githubusercontent.com/ftobon/steam-classes/master/images/air-sled/air-sled-05.jpg)
-![motor mount](https://raw.githubusercontent.com/ftobon/steam-classes/master/images/air-sled/air-sled-06.jpg)
+If you have the resources you may choose to make this part with your students. Since it's reusable from class to class we have chosen to make it ahead of time. The main triangle is 1/8" hardboard MDF and the square is 1/4 inch plywood. The center hole allows the motor axle to spin freely and the 4 outside holes match the motor bracket (you might have to change this according to your particular motor). [PDF download of the motor mount plans](https://github.com/holasciarts/steam-classes/raw/master/images/air-sled/air-sled-motor-mount.pdf).
+![motor mount](https://raw.githubusercontent.com/holasciarts/steam-classes/master/images/air-sled/air-sled-motor-mount.jpg)
+![motor mount](https://raw.githubusercontent.com/holasciarts/steam-classes/master/images/air-sled/air-sled-05.jpg)
+![motor mount](https://raw.githubusercontent.com/holasciarts/steam-classes/master/images/air-sled/air-sled-06.jpg)
 
 **Construction**
 
-The first step is to transfer the dimensions from the plans [PDF download](https://github.com/ftobon/steam-classes/raw/master/images/air-sled/air-sled-dimensions.pdf) (PDF dowload) to the foamboard. The plans are drawn to maximize the use of material an minimize the number of cuts. This step only requires pencil and ruler. 
+The first step is to transfer the dimensions from the plans [PDF download](https://github.com/holasciarts/steam-classes/raw/master/images/air-sled/air-sled-dimensions.pdf) (PDF dowload) to the foamboard. The plans are drawn to maximize the use of material an minimize the number of cuts. This step only requires pencil and ruler. 
 
-![air sled dimensions](https://raw.githubusercontent.com/ftobon/steam-classes/master/images/air-sled/air-sled-dimensions.jpg)
-![air sled dimensions](https://raw.githubusercontent.com/ftobon/steam-classes/master/images/air-sled/air-sled-16.jpg)
+![air sled dimensions](https://raw.githubusercontent.com/holasciarts/steam-classes/master/images/air-sled/air-sled-dimensions.jpg)
+![air sled dimensions](https://raw.githubusercontent.com/holasciarts/steam-classes/master/images/air-sled/air-sled-16.jpg)
 
 
 Next is cutting. I prefer to have all the parts cut before beginning assembly. This is a good moment to talk about safety and how to properly hold the blade and the ruler. Also when working with foam core there are 2 types of cuts: a normal cut when you go all the way through the material, and a *score cut* when you cut just on one side and then break the material along the your score line leaving one side of the paper intact to serve as a hinge. 
@@ -66,17 +66,17 @@ After all the pieces are cut, namely the base, the sides and the rudder it is ti
 >> add picture of rudder bevel
 
 When hot-gluing the sides and the rudder it's important that they are perpendicular to the base. You can accomplish that with a simple square but we decided to make a couple of simple wooden jigs to make the job easier:
-![setting up jig](https://github.com/ftobon/steam-classes/raw/master/images/air-sled/air-sled-01.jpg)
-![setting up jig](https://github.com/ftobon/steam-classes/raw/master/images/air-sled/air-sled-02.jpg)
-![rudder jig](https://github.com/ftobon/steam-classes/raw/master/images/air-sled/air-sled-03.jpg)
+![setting up jig](https://github.com/holasciarts/steam-classes/raw/master/images/air-sled/air-sled-01.jpg)
+![setting up jig](https://github.com/holasciarts/steam-classes/raw/master/images/air-sled/air-sled-02.jpg)
+![rudder jig](https://github.com/holasciarts/steam-classes/raw/master/images/air-sled/air-sled-03.jpg)
 
 with this jig you can hold the piece to be glued with a couple of pushpins: 
-![rudder jig](https://github.com/ftobon/steam-classes/raw/master/images/air-sled/air-sled-04.jpg)
+![rudder jig](https://github.com/holasciarts/steam-classes/raw/master/images/air-sled/air-sled-04.jpg)
 
 After all the foamcore sections are glued and reinforced glue the motor mount on the center of the craft. Also notice the chopstick between the sides and the motor mount, it is also attached with hot glue. To reinforce the rudder add a tongue depressor at a 45 degree angle:
 
-![rudder jig](https://github.com/ftobon/steam-classes/raw/master/images/air-sled/air-sled-12.jpg)
-![motor mount](https://github.com/ftobon/steam-classes/raw/master/images/air-sled/air-sled-13.jpg)
+![rudder jig](https://github.com/holasciarts/steam-classes/raw/master/images/air-sled/air-sled-12.jpg)
+![motor mount](https://github.com/holasciarts/steam-classes/raw/master/images/air-sled/air-sled-13.jpg)
 
 Glue tonge depressors on the bottom of the craft to serve as skates. These work well on most surfaces.
 
@@ -84,11 +84,11 @@ Glue tonge depressors on the bottom of the craft to serve as skates. These work 
 
 Mounting the electronics
 The 9 gram servo gets attached to the rudder with a bit of hot glue and then it's reinforced with zip-ties. The control horn is made out of a bent piece of gift card and the control wire is a paper clip as seen in the picture:
-![servo](https://github.com/ftobon/steam-classes/raw/master/images/air-sled/air-sled-09.jpg)
+![servo](https://github.com/holasciarts/steam-classes/raw/master/images/air-sled/air-sled-09.jpg)
 
 The easiest way to attach the motor is using zip-ties. These have the added benefit of breaking easily during crashes and are very easy to replace on the field:
-![motor mount](https://github.com/ftobon/steam-classes/raw/master/images/air-sled/air-sled-08.jpg)
-![motor mount](https://github.com/ftobon/steam-classes/raw/master/images/air-sled/air-sled-07.jpg)
+![motor mount](https://github.com/holasciarts/steam-classes/raw/master/images/air-sled/air-sled-08.jpg)
+![motor mount](https://github.com/holasciarts/steam-classes/raw/master/images/air-sled/air-sled-07.jpg)
 
 The ESC and the receiver can be mounted using some sticky back velcro, this also serves as a battery holder:
 
@@ -107,6 +107,7 @@ Turn things on in the following order:
 * Wait for the audible confirmation from the ESC
 * Do a quick left and right check to ensure the servo is connected properly
 * Slowly increase the throttle until the propeller starts going
+
 
 
 
