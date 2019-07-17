@@ -2,8 +2,21 @@
 
 The goal of our template is to provide a base that can be oriented in different ways, and that simplifies the task of aligning components. That way it can be used as a modular system that allows you to build singular mechanisms or connect them in creative ways. 
 
+## As a class
+**Class description:** Making moving sculptures (Automata) is a fun way of exploring the way
+machines work. By crafting their own models students will be introduced
+to cams, cranks, levers, linkages and gears. A hands-on way of understanding
+simple mechanisms that are the basis for more complex machines.
 
-# Printable Template
+**Teacher Notes:** Cutting foam core precisely can be a challenge for younger students so you can provide them with the boxes. Also, alignment is probably the number one thing to watch out for if you are looking for smooth movement.
+
+**Inspiration and Resources:**
+* https://www.robives.com/ makes great paper and laser cut models.
+* https://cabaret.co.uk/ Cabaret Mechanical Theater started as a humble shop and became an organization that presents automata exhibits around the world. Their website has lots material to use. 
+
+
+
+## Printable Template
 ![4 sides](https://github.com/holasciarts/steam-classes/blob/master/images/kinetic-sculptures/4-sides-flat.jpg)
 
 The base box has 4 sides. We kept the same width on all the sides to facilitate cutting and to make it work with any material thickness. Start by downloading and printing the template. There are 3 sizes available. If you don't know where to start, choose the medium size. Children have an easier time with the bigger version. Box dimensions are approximate and will vary a bit depending on the thickness of your material:
@@ -125,7 +138,7 @@ This build makes a simple reciprocating motion with a single cam. It could be im
 
 See the examples page for some ideas you can recreate using this base. 
 
-# CNC router Kit
+## CNC router Kit
 
 ![cnc-kit-flat-image](https://github.com/holasciarts/steam-classes/blob/master/images/kinetic-sculptures/cnc-kit-flat.jpg)
 
@@ -140,7 +153,7 @@ This produces a box that is roughly 4" x 3" x 2.5". The holes are sized for the 
 ![example](https://github.com/holasciarts/steam-classes/blob/master/images/kinetic-sculptures/automata-example9.jpg)
 
 
-# Examples
+## Examples
 
 Here is a collection of automata built using the template. Most of them use paper for decoration, and sometimes as a functional element. Some axles and cranks are made out of wire (including pipe cleaners) and some out of skewers or wooden dowels. 
 
