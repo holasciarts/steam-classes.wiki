@@ -1,3 +1,6 @@
+![](images/simple-blinker/simple-blinker.jpg)
+
+
 Probably the most basic circuit you can build. We designed this circuit board with bigger copper pads to introduce soldering to beginners. The circuit boards can be carved with a CNC machine (we use a Carvey from Inventables).
 
 **Tools**
