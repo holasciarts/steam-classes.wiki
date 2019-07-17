@@ -13,6 +13,7 @@ simple mechanisms that are the basis for more complex machines.
 **Inspiration and Resources:**
 * https://www.robives.com/ makes great paper and laser cut models.
 * https://cabaret.co.uk/ Cabaret Mechanical Theater started as a humble shop and became an organization that presents automata exhibits around the world. Their website has lots material to use. 
+* https://www.exploratorium.edu/tinkering The tinkering studio hosts automata making classes at the Exploratorium Museum in San Francisco.
 
 
 
