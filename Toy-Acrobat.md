@@ -51,10 +51,24 @@ Done with the handles.
 Now attach the cross bar on one of the notches. 
 
 ![](https://github.com/holasciarts/steam-classes/blob/master/images/toy-acrobat/acrobat-assembly-6.jpg)
+
+A piece of wire will hold the limbs to the acrobat. In this case we added some loops but you can get away
+with just a bend. 
+
 ![](https://github.com/holasciarts/steam-classes/blob/master/images/toy-acrobat/acrobat-assembly-7.jpg)
+
+The limbs need to be quite loose. 
+
 ![](https://github.com/holasciarts/steam-classes/blob/master/images/toy-acrobat/acrobat-assembly-8.jpg)
+
+
 ![](https://github.com/holasciarts/steam-classes/blob/master/images/toy-acrobat/acrobat-assembly-9.jpg)
+
+Done with the acrobat. 
+
 ![](https://github.com/holasciarts/steam-classes/blob/master/images/toy-acrobat/acrobat-assembly-10.jpg)
+
+d
 ![](https://github.com/holasciarts/steam-classes/blob/master/images/toy-acrobat/acrobat-assembly-11.jpg)
 ![](https://github.com/holasciarts/steam-classes/blob/master/images/toy-acrobat/acrobat-assembly-12.jpg)
 ![](https://github.com/holasciarts/steam-classes/blob/master/images/toy-acrobat/acrobat-assembly-13.jpg)
