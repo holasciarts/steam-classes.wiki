@@ -15,4 +15,11 @@ There are 4 different characters you can cut and decorate. A generic stick figur
 
 **Files:**
 * [Frame](https://github.com/holasciarts/steam-classes/blob/master/svg-files/toy-acrobat/acrobat-frame-3mm-plywood.svg)
-*  
+* [generic acrobat](https://github.com/holasciarts/steam-classes/blob/master/svg-files/toy-acrobat/generic-figure.svg) 
+* [animal acrobat](https://github.com/holasciarts/steam-classes/blob/master/svg-files/toy-acrobat/animal-figure.svg) 
+* [man acrobat](https://github.com/holasciarts/steam-classes/blob/master/svg-files/toy-acrobat/man-figure.svg) 
+* [calaca acrobat](https://github.com/holasciarts/steam-classes/blob/master/svg-files/toy-acrobat/calaca-figure.svg) 
+* [All shapes in a single file](https://github.com/holasciarts/steam-classes/blob/master/svg-files/toy-acrobat/toy-acrobat-all-shapes.svg) 
+* [Printable PDF](https://github.com/holasciarts/steam-classes/blob/master/svg-files/toy-acrobat/printable.pdf) for hand cutting
+
+## Assembly
