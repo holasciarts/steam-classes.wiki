@@ -1,1 +1,18 @@
-Inspired by a traditional toy. 
+This laser cut toy acrobat is inspired by a traditional toy. The acrobat character is attached to a twisted string, when you apply tension, the string tends to unwind making the acrobat spin around. We designed this laser cut version so it would be an easy and fun project for students to decorate and assemble with very few tools. It has a couple of non-traditional features: the center bar of the frame can be attached in two different locations to play with the leverage, and the notches on the side of the vertical pieces allow the students to vary the string length. 
+
+There are 4 different characters you can cut and decorate. A generic stick figure, and old school man, an animal, and a skeleton (or "calaca" as it's know in Mexico). Naturally you can mix and match. For decoration we recommend looking at pictures of [Alebrijes](https://en.wikipedia.org/wiki/Alebrije), the brightly colored sculptures of Mexican folk art.
+
+**Materials:**
+* 3mm plywood
+* String
+* Wire that is easy to bend (like paperclips)
+* Your choice of paints or markers for decoration
+
+**Tools:**
+* Pliers
+* Wire cutters
+* Scissors
+
+**Files:**
+* [Frame](https://github.com/holasciarts/steam-classes/blob/master/svg-files/toy-acrobat/acrobat-frame-3mm-plywood.svg)
+*  
