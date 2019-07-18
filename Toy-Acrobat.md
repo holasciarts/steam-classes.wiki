@@ -23,3 +23,41 @@ There are 4 different characters you can cut and decorate. A generic stick figur
 * [Printable PDF](https://github.com/holasciarts/steam-classes/blob/master/svg-files/toy-acrobat/printable.pdf) for hand cutting
 
 ## Assembly
+
+
+
+![](https://github.com/holasciarts/steam-classes/blob/master/images/toy-acrobat/acrobat-assembly-1.jpg)
+
+Start by laser cutting your pieces and making sure you have all of them.
+
+
+
+![](https://github.com/holasciarts/steam-classes/blob/master/images/toy-acrobat/acrobat-assembly-2.jpg)
+
+Insert the "key" on the handle, it is a tight fit.
+
+
+![](https://github.com/holasciarts/steam-classes/blob/master/images/toy-acrobat/acrobat-assembly-3.jpg)
+
+Add the additional handle piece. The intention is to make the handle thicker so it's easier to squeeze. 
+If the keydoesn't hold it you could add a little bit of glue. 
+
+![](https://github.com/holasciarts/steam-classes/blob/master/images/toy-acrobat/acrobat-assembly-4.jpg)
+
+Done with the handles. 
+
+![](https://github.com/holasciarts/steam-classes/blob/master/images/toy-acrobat/acrobat-assembly-5.jpg)
+
+Now attach the cross bar on one of the notches. 
+
+![](https://github.com/holasciarts/steam-classes/blob/master/images/toy-acrobat/acrobat-assembly-6.jpg)
+![](https://github.com/holasciarts/steam-classes/blob/master/images/toy-acrobat/acrobat-assembly-7.jpg)
+![](https://github.com/holasciarts/steam-classes/blob/master/images/toy-acrobat/acrobat-assembly-8.jpg)
+![](https://github.com/holasciarts/steam-classes/blob/master/images/toy-acrobat/acrobat-assembly-9.jpg)
+![](https://github.com/holasciarts/steam-classes/blob/master/images/toy-acrobat/acrobat-assembly-10.jpg)
+![](https://github.com/holasciarts/steam-classes/blob/master/images/toy-acrobat/acrobat-assembly-11.jpg)
+![](https://github.com/holasciarts/steam-classes/blob/master/images/toy-acrobat/acrobat-assembly-12.jpg)
+![](https://github.com/holasciarts/steam-classes/blob/master/images/toy-acrobat/acrobat-assembly-13.jpg)
+![](https://github.com/holasciarts/steam-classes/blob/master/images/toy-acrobat/acrobat-assembly-14.jpg)
+![](https://github.com/holasciarts/steam-classes/blob/master/images/toy-acrobat/acrobat-assembly-15.jpg)
+![](https://github.com/holasciarts/steam-classes/blob/master/images/toy-acrobat/acrobat-assembly-16.jpg)
