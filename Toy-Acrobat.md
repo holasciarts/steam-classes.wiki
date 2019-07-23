@@ -29,8 +29,8 @@ There are 4 different characters you can cut and decorate. A generic stick figur
 
 ![](https://github.com/holasciarts/steam-classes/blob/master/images/toy-acrobat/acrobat-assembly-1.jpg)
 
-Start by laser cutting your pieces and making sure you have all of them.
-
+Start by laser cutting your pieces and making sure you have all of them. Be mindful of the wood grain direction when placing the long pieces, they will work better if the grain runs lengthwise, if the grain is crosswise they will tend to 
+bend more.
 
 
 ![](https://github.com/holasciarts/steam-classes/blob/master/images/toy-acrobat/acrobat-assembly-2.jpg)
