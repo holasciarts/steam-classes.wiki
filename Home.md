@@ -3,7 +3,7 @@ We are using this github repository to document some class ideas, projects and r
 
 Feel free to copy, use, modify and redistribute any of these materials.
 
-If you have questions or suggestions you can contact us on github or at ftobon@heartofla.org
+If you have questions or suggestions you can contact us on github or at ftobon@heartofla.org or abraham@heartofla.org
 
 Happy Making!
 
