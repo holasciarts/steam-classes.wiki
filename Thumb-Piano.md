@@ -19,6 +19,9 @@ them together.
 * White glue
 
 ## Files:
-*
-*
-*
+* [folder with all the files](https://github.com/holasciarts/steam-classes/tree/master/svg-files/thumb-piano)
+* [3 mm plywood](https://github.com/holasciarts/steam-classes/blob/master/svg-files/thumb-piano/thumb-piano-3mm.svg) - the score lines are decorative in this piece.
+* [6mm plywood](https://github.com/holasciarts/steam-classes/blob/master/svg-files/thumb-piano/thumb-piano-6mm.svg) - score lines on these pieces will help you glue the cross bars in place
+* [Chipboard](https://github.com/holasciarts/steam-classes/blob/master/svg-files/thumb-piano/thumb-piano-chipboard.svg) - the score lines on the chipboard will help you kerf bend the chipboard and glue the backer as well. For the score on the settings we used on the 45 watt glowforge laser cutter were speed 200/power 10. But you might have to play around with your own machine and materials to get the right settings. 
+
+## Assembly:
