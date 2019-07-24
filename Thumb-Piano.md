@@ -63,31 +63,57 @@ After that apply a small amount of glue for the small bottom crossbars.
 
 ![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-9.jpg)
 
-
+Bottom crossbars in place.
 
 ![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-10.jpg)
 
+Place the top crossbar.
+
 ![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-11.jpg)
+
+And the thumbscrews. Now set this assembly aside and lets grab the other chipboard parts.
 
 ![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-12.jpg)
 
+Now we'll glue the two pieces that will be the bottom of the body. Use the score marks to help you align the small piece
+to the bigger one
+
 ![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-13.jpg)
+
+Apply a thin layer of glue. 
 
 ![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-14.jpg)
 
+Make sure you have a good alignment and set it aside. You can put a heavy book on top for a few minutes to get good adhesion.
+
 ![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-15.jpg)
+
+Gently bend the curves on the side piece. If it delaminates it can be fixed with tape or glue. 
+
 
 ![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-16.jpg)
 
+After gently bending all the corners join the ends. 
+
 ![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-17.jpg)
+
+Put a small piece of tape inside to hold it together. 
 
 ![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-18.jpg)
 
+And outside. We can remove this piece later. 
+
 ![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-19.jpg)
+
+The side walls ready to be fit to the bottom face. 
 
 ![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-20.jpg)
 
+It's a good idea to dry fit it before adding any glue to work out any kinks. 
+
 ![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-21.jpg)
+
+If everything fits together well. 
 
 ![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-22.jpg)
 
