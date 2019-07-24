@@ -29,62 +29,62 @@ them together.
 
 ![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-1.jpeg)
 
-![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-2.jpeg)
+![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-2.jpg)
 
-![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-3.jpeg)
+![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-3.jpg)
 
-![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-4.jpeg)
+![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-4.jpg)
 
-![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-5.jpeg)
+![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-5.jpg)
 
-![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-6.jpeg)
+![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-6.jpg)
 
-![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-7.jpeg)
+![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-7.jpg)
 
-![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-8.jpeg)
+![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-8.jpg)
 
-![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-9.jpeg)
+![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-9.jpg)
 
-![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-10.jpeg)
+![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-10.jpg)
 
-![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-11.jpeg)
+![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-11.jpg)
 
-![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-12.jpeg)
+![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-12.jpg)
 
-![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-13.jpeg)
+![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-13.jpg)
 
-![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-14.jpeg)
+![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-14.jpg)
 
-![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-15.jpeg)
+![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-15.jpg)
 
-![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-16.jpeg)
+![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-16.jpg)
 
-![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-17.jpeg)
+![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-17.jpg)
 
-![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-18.jpeg)
+![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-18.jpg)
 
-![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-19.jpeg)
+![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-19.jpg)
 
-![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-20.jpeg)
+![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-20.jpg)
 
-![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-21.jpeg)
+![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-21.jpg)
 
-![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-22.jpeg)
+![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-22.jpg)
 
-![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-23.jpeg)
+![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-23.jpg)
 
-![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-24.jpeg)
+![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-24.jpg)
 
-![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-25.jpeg)
+![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-25.jpg)
 
-![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-26.jpeg)
+![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-26.jpg)
 
-![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-27.jpeg)
+![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-27.jpg)
 
-![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-28.jpeg)
+![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-28.jpg)
 
-![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-29.jpeg)
+![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-29.jpg)
 
-![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-30.jpeg)
+![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-30.jpg)
 
-![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-31.jpeg)
+![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-31.jpg)
