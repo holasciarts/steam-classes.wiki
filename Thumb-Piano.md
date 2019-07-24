@@ -125,7 +125,7 @@ Use as many rubber bands as you need to hold the side walls in place while the g
 
 ![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-24.jpg)
 
-When the glue has cured dry fit the top face. 
+When the glue has cured on the bottom face, dry fit the top face. 
 
 
 ![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-25.jpg)
@@ -138,18 +138,24 @@ Apply some glue to the edge in the same way we did the bottom face.
 
 ![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-27.jpg)
 
-Some glue will squeeze out but it can be cleaned with a moist paper towel or rag.
+Glue all around.
 
 ![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-28.jpg)
 
-Clamp the whole thing with as many rubber bands as necessary.
+Some glue will squeeze out but it can be cleaned with a moist paper towel or rag.
+
 
 ![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-29.jpg)
 
-Including a rubber band on the perimeter. Then set aside to cure.
+Clamp the whole thing with as many rubber bands as necessary.
+
 
 ![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-30.jpg)
 
-Whey it has cured take the rubber bands off and slide your tines in place. 
+Including a rubber band on the perimeter. Then set aside to cure.
+
 
 ![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-31.jpg)
+
+Whey it has cured take the rubber bands off and slide your tines in place. Filing the edges of the tines is a good idea as your fingers will be plucking these a lot. 
+
