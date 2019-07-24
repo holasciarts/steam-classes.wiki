@@ -159,3 +159,19 @@ Including a rubber band on the perimeter. Then set aside to cure.
 
 Whey it has cured take the rubber bands off and slide your tines in place. Filing the edges of the tines is a good idea as your fingers will be plucking these a lot. 
 
+### Rigid crossbars alternative:
+
+Wooden crossbars give a warmer sound, if you want a brighter sound and are willing to do some extra work you can add
+some rigidity with nails. Use [this file for the 6mm crossbar](https://github.com/holasciarts/steam-classes/blob/master/svg-files/thumb-piano/thumb-piano-6mm-nail.svg) and engrave the red square to create a groove. 
+
+![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-35.jpg)
+
+Any long nail will do, we had these 8d 2-1/2" nails. 
+
+![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-32.jpg)
+
+
+![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-33.jpg)
+![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-34.jpg)
+
+![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-36.jpg)
