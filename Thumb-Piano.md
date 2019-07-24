@@ -21,6 +21,12 @@ them together.
 * White glue
 * Screws and matching wing-nuts. The holes in the above files are sized for #10-24 screws (very close to 8mm), and the length should be no less than 1.25" (30mm). But you can modify them to fit your own screws. 
 
+Optional for more  [rigid crossbars](https://github.com/holasciarts/steam-classes/wiki/Thumb-Piano#rigid-crossbars-alternative)
+
+* Cyanoacrylate glue  
+* 2 -1/2" nails (6.35 cm)
+
+
 ## Files:
 * [folder with all the files](https://github.com/holasciarts/steam-classes/tree/master/svg-files/thumb-piano)
 * [3 mm plywood](https://github.com/holasciarts/steam-classes/blob/master/svg-files/thumb-piano/thumb-piano-3mm.svg) - the score lines are decorative in this piece.
@@ -170,8 +176,16 @@ Any long nail will do, we had these 8d 2-1/2" nails.
 
 ![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-32.jpg)
 
+Use some cyanoacrylate glue to bond the nails for the bottom crossbars.
 
 ![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-33.jpg)
+
+Use the CA glue on the top crossbar to hold the nail. 
+
 ![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-34.jpg)
 
+The nail head was filed away .
+
 ![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-36.jpg)
+
+Assemble as before. 
