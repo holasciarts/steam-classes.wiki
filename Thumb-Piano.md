@@ -26,3 +26,65 @@ them together.
 * [Chipboard](https://github.com/holasciarts/steam-classes/blob/master/svg-files/thumb-piano/thumb-piano-chipboard.svg) - the score lines on the chipboard will help you kerf bend the chipboard and glue the backer as well. For the score on the settings we used on the 45 watt glowforge laser cutter were speed 200 - power 10. But you might have to play around with your own machine and materials to get the right settings. 
 
 ## Assembly:
+
+![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-1.jpeg)
+
+![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-2.jpeg)
+
+![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-3.jpeg)
+
+![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-4.jpeg)
+
+![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-5.jpeg)
+
+![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-6.jpeg)
+
+![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-7.jpeg)
+
+![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-8.jpeg)
+
+![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-9.jpeg)
+
+![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-10.jpeg)
+
+![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-11.jpeg)
+
+![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-12.jpeg)
+
+![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-13.jpeg)
+
+![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-14.jpeg)
+
+![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-15.jpeg)
+
+![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-16.jpeg)
+
+![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-17.jpeg)
+
+![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-18.jpeg)
+
+![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-19.jpeg)
+
+![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-20.jpeg)
+
+![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-21.jpeg)
+
+![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-22.jpeg)
+
+![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-23.jpeg)
+
+![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-24.jpeg)
+
+![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-25.jpeg)
+
+![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-26.jpeg)
+
+![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-27.jpeg)
+
+![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-28.jpeg)
+
+![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-29.jpeg)
+
+![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-30.jpeg)
+
+![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-31.jpeg)
