@@ -1,7 +1,9 @@
+![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-thumbnail.jpg)
+
 This laser cut thumb piano, also know as a kalimba, mbira or [lamellophone](https://en.wikipedia.org/wiki/Lamellophone) is intended to be a project kit that uses relatively inexpensive materials and yields a nice looking instrument. 
 
 ### Inspiration and resources:
-* Look at this [trash kalimba instructable](https://www.instructables.com/id/Trash-Kalimba-Musical-Instrument/) for more ideas on different tines and crossbars. 
+* Look at this [trash kalimba instructable](https://www.instructables.com/id/Trash-Kalimba-Musical-Instrument/) for ideas on different types of tines and crossbars. 
 
 ## Tools:
 * Screwdriver 
@@ -29,21 +31,39 @@ them together.
 
 ![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-1.jpeg)
 
+Gather all your parts. 
+
 ![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-2.jpg)
+
+The first step is to glue the plywood front to the chipboard backer. Both parts have the hexagon sound hole.
 
 ![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-3.jpg)
 
+Spread a thin layer of glue. The thinner the better. 
+
 ![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-4.jpg)
+
+After these two parts are glued you will notice the small offset left for the sides.
 
 ![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-5.jpg)
 
+Thread the screws with the heads on the chipboard side.
+
 ![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-6.jpg)
+
+Screw them on the thicker piece of wood, keep the score marks on top.
 
 ![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-7.jpg)
 
+The screws will help us align and clamp the pieces together.
+
 ![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-8.jpg)
 
+After that apply a small amount of glue for the small bottom crossbars. 
+
 ![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-9.jpg)
+
+
 
 ![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-10.jpg)
 
