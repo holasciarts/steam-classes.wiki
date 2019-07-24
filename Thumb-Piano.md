@@ -17,6 +17,7 @@ them together.
 * Windshield wipers for the tines, although any springy metal will do.
 * Rubber bands
 * White glue
+* Screws and matching wing-nuts. The holes in the above files are sized for #10-24 screws (very close to 8mm), and the length should be no less than 1.24" (30mm). But you can modify them to fit your own screws. 
 
 ## Files:
 * [folder with all the files](https://github.com/holasciarts/steam-classes/tree/master/svg-files/thumb-piano)
