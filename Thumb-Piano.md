@@ -113,24 +113,43 @@ It's a good idea to dry fit it before adding any glue to work out any kinks.
 
 ![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-21.jpg)
 
-If everything fits together well. 
+If everything fits together, add a small bead of glue on the step. 
 
 ![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-22.jpg)
 
+Glue all around. 
+
 ![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-23.jpg)
+
+Use as many rubber bands as you need to hold the side walls in place while the glue cures. 
 
 ![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-24.jpg)
 
+When the glue has cured dry fit the top face. 
+
+
 ![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-25.jpg)
+
+When you are happy with it remove it and..
 
 ![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-26.jpg)
 
+Apply some glue to the edge in the same way we did the bottom face. 
+
 ![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-27.jpg)
+
+Some glue will squeeze out but it can be cleaned with a moist paper towel or rag.
 
 ![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-28.jpg)
 
+Clamp the whole thing with as many rubber bands as necessary.
+
 ![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-29.jpg)
 
+Including a rubber band on the perimeter. Then set aside to cure.
+
 ![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-30.jpg)
+
+Whey it has cured take the rubber bands off and slide your tines in place. 
 
 ![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-31.jpg)
