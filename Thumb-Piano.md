@@ -163,7 +163,7 @@ Including a rubber band on the perimeter. Then set aside to cure.
 
 ![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-31.jpg)
 
-Whey it has cured take the rubber bands off and slide your tines in place. Filing the edges of the tines is a good idea as your fingers will be plucking these a lot. 
+When it cures take the rubber bands off and slide your tines in place. Filing the edges of the tines is a good idea as your fingers will be plucking these a lot. 
 
 ### Rigid crossbars alternative:
 
