@@ -178,11 +178,11 @@ Any long nail will do, we had these 8d 2-1/2" nails.
 
 Use some cyanoacrylate glue to bond the nails for the bottom crossbars.
 
-![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-33.jpg)
+![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-34.jpg)
 
 Use the CA glue on the top crossbar to hold the nails. 
 
-![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-34.jpg)
+![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-33.jpg)
 
 The nail heads were filed away .
 
