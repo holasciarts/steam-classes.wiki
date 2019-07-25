@@ -180,11 +180,11 @@ Use some cyanoacrylate glue to bond the nails for the bottom crossbars.
 
 ![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-33.jpg)
 
-Use the CA glue on the top crossbar to hold the nail. 
+Use the CA glue on the top crossbar to hold the nails. 
 
 ![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-34.jpg)
 
-The nail head was filed away .
+The nail heads were filed away .
 
 ![Thumb piano](https://github.com/holasciarts/steam-classes/blob/master/images/thumb-piano/thumb-piano-assembly-36.jpg)
 
