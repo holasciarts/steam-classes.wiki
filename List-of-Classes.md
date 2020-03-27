@@ -1,6 +1,56 @@
 This is a list of classes we have offered at the HOLA Sci-Arts department during the last few years.
 
 
+### Creative Coding with JavaScript
+This class will be an exploration of the visual arts with computer programming. Students will learn computer science concepts with the instant gratification of visual feedback using a beginner friendly platform called Processing. The projects will focus on animations, manipulating color and using math in a playful way. 
+
+
+### Hello Turtles! Programming and design with turtle graphics.
+Geometry can be fun if you add some turtles. In this class students will learn to program a virtual turtle to explore geometry and make interesting images in the process. From simple polygons and stars to randomly generated images. An additional goal of the class will be to make something outside of the screen with these designs using tools like the vinyl cutter, CNC machine and 3D Printer. 
+
+
+### Sound Makers- Handmade Music
+Music can be found in strange places. In this class we will go in a quest to find it by working on several sound making projects, both analog and digital. We will make simple instruments like thumb pianos and slide whistles, experiment with amplified sound and sound synthesis and look into the science of music making.  
+
+
+### What's inside?
+Taking things apart can be a fun way of figuring out how they work. In this class we'll take things apart using the right tools and a safe approach. We'll take apart appliances, toys and tools and we'll discuss how things are put together, what tools to use and what are the different electronic and mechanical components. We'll keep an eye out for components that can be used for other projects and learn about safely disposing of the parts we can't use.
+
+### Design For making
+This class will give students the skills they need to turn their ideas into digital designs. Students will get familiar with vector drawing software and other digital tools. Towards the end of the class we'll explore ways of turning these digital designs into tangible objects using the vinyl cuter, CNC machine or 3D printer.
+
+### code.play
+This class will be an exploration of the visual arts with computer programming. Students will learn computer science concepts with the instant gratification of visual feedback using a beginner friendly platform called Processing. The projects will focus on animations, manipulating color and using math in a playful way. 
+
+### Make it walk
+The projects in this class will explore the ways in which we can make robots move around. Students will learn how to wire, and program a tiny computer that can control motors and other electronic components, and will build their own walking, crawling and rolling bots inspired by terrestrial animals.
+In this class, students will explore locomotion by building robots that can move around without using wheels. Instead, we will tinker with simple machines that can crawl, walk or roll, and are connected to a small computer. Students will learn to write basic code to control motors, lights and other electronic components.
+
+### Paper Engineering
+Paper is amazing stuff. It's easy to work with, and it can be stiff and strong, or light and springy. And you can build moving mechanisms and structures with it. In this class, we will explore engineering concepts by making things with paper: including folding techniques, 3-dimensional structures, pop-ups and origami robots.
+
+
+### Arduino Class
+The Arduino is a learning platform that combines programming and electronics. In this class, students will learn to wire electronic components and write the code that makes them work. Working with Arduino microcontrollers is a gateway into building robots, and devices that bridge the gap between computers and the physical world.
+
+
+#Lego Contraptions
+Using the LEGO technic system students will build several models with moving parts. The models will be fun to play with and will demonstrate how gears, levers and pulleys work, and how complex movements can be achieved with simple mechanisms.
+This class will be a playful exploration of moving mechanisms using the LEGO technic system. The projects will include gears, pulleys, levers and rubber bands. We'll make a couple of rubber band powered vehicles, a drawing machine and other contraptions that introduce basic machine engineering concepts.
+By making moving contraptions with LEGO students will learn physics and engineering concepts. Building rubber band powered vehicles, drawing machines and top spinners is a fun way of learning about gears, pulleys, levers and cams, while being confronted with the challenges of making things that move.
+
+
+
+### Automata Lab
+Making moving sculptures (Automata) is a fun way of exploring the way
+machines work. By crafting their own models students will be introduced
+to cams, cranks, levers, linkages and gears. A hands-on way of understanding
+simple mechanisms that are the basis for more complex machines.
+
+### Discover Electronics
+This class will be a hands-on exploration of electronic fundamentals. The projects will include circuits that produce light, sound and motion. Introducing students to key concepts about electricity, electronic components and their functions, and basic skills like soldering and using a multimeter.
+This class introduces tools, skills and concepts in electronics through a series of hands-on projects. Students will learn how to solder, how to use a multimeter and how to identify key electronic components. The class will go from building a simple flashlight from scratch to programming micro-controllers, including a few experiments where we break things to learn from failure.
+Electronics are everywhere but they seem like magic to most of us. In this class we'll start putting electronic components together right away to discover what they do. We'll build some simple circuits like a flashlight and a sound maker while learning how to identify components, how to solder, and how to troubleshoot using a multi-meter, then we'll learn some of the theory behind it all.
 
 ### FabLab
 In this class students will meet the computer controlled carving machine. A cousin to the 3D printer that can cut and carve on plastic, wood and metal. Students will learn how to use this friendly desktop robot to turn their ideas into real and precisely made objects.In this class students will turn ideas into sketches, then into computer designs and then into real objects using our "Carvey" - a computer controlled machine that can work with plastic, wood and metal. Students will gain a hands-on understanding of the process used by designers and engineers to prototype their creations.
