@@ -34,14 +34,25 @@ Paper is amazing stuff. It's easy to work with, and it can be stiff and strong, 
 The Arduino is a learning platform that combines programming and electronics. In this class, students will learn to wire electronic components and write the code that makes them work. Working with Arduino microcontrollers is a gateway into building robots, and devices that bridge the gap between computers and the physical world.
 
 
-#Lego Contraptions
+## Lego Contraptions
+
+### Class Description
+
 Using the LEGO technic system students will build several models with moving parts. The models will be fun to play with and will demonstrate how gears, levers and pulleys work, and how complex movements can be achieved with simple mechanisms.
 This class will be a playful exploration of moving mechanisms using the LEGO technic system. The projects will include gears, pulleys, levers and rubber bands. We'll make a couple of rubber band powered vehicles, a drawing machine and other contraptions that introduce basic machine engineering concepts.
 By making moving contraptions with LEGO students will learn physics and engineering concepts. Building rubber band powered vehicles, drawing machines and top spinners is a fun way of learning about gears, pulleys, levers and cams, while being confronted with the challenges of making things that move.
 
+### Teacher Notes:
 
+The goal of this class is to make things that move with the LEGO technic system. Each class was dedicated to a project or activity, sometimes accompanied with some videos and or a little bit of theory. Some of the projects, like the rubber band powered vehicles, can be turned into fun competitions. There is no specific order to the projects so you can pick any project you find inspiring.
 
-### Automata Lab
+### Inspiration and Resources:
+* The book [KLUTZ crazy action contraptions](https://www.amazon.com/Klutz-Crazy-Action-Contraptions-Craft/dp/1591747694/ref=lp_2594924011_1_9?srs=2594924011&ie=UTF8&qid=1491352025&sr=8-9)
+
+* Extendable Claw: A simple collapsible structure that can be made with any long pieces and studs. You can challenge your students to make the longest possible arm that is still functional. [Lego claw arm on bricks.stackexchange.org](http://bricks.stackexchange.com/questions/1869/how-to-make-a-lego-claw-arm/1871#1871),and 
+[demonstration video](https://youtu.be/P4teCuW-KfE)
+
+## Automata Lab
 Making moving sculptures (Automata) is a fun way of exploring the way
 machines work. By crafting their own models students will be introduced
 to cams, cranks, levers, linkages and gears. A hands-on way of understanding
@@ -58,7 +69,7 @@ In this class students will meet the computer controlled carving machine. A cous
 
 ### Build a hovercraft - air sled
 Using skewers, foam-core, packing tape, and hot glue students will build a
-radio controlled hovercraft (air sled). By creating their own vehicle from scratch, studentswill learn about linking electronics with moving parts and making functional machines. This is a good step towards making other radio controlled craft such as airplanes, boats and multi-rotors (drones).
+radio controlled hovercraft (air sled). By creating their own vehicle from scratch, student swill learn about linking electronics with moving parts and making functional machines. This is a good step towards making other radio controlled craft such as airplanes, boats and multi-rotors (drones).
 
 
 ### Tiny Machines
