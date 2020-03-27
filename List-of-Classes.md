@@ -16,11 +16,19 @@ Also, I often make it a point to read the [p5.js community statement](https://p5
 * [CS Teaching Tips](https://www.csteachingtips.org/) has great resources for teachers, including downloadable tip sheets and ideas for conducting classes.  
 * https://p5js.org/
 * https://processing.org/ 
-* 
+
 
 ## Hello Turtles! Programming and design with turtle graphics.
+### Class Description:
 Geometry can be fun if you add some turtles. In this class students will learn to program a virtual turtle to explore geometry and make interesting images in the process. From simple polygons and stars to randomly generated images. An additional goal of the class will be to make something outside of the screen with these designs using tools like the vinyl cutter, CNC machine and 3D Printer. 
-
+### Teacher Notes:
+I was one of those people that used to think that turtle geometry was for kids, but I gained a fair amount of respect for it after taking a professional development workshop with [Leah Buechley](http://leahbuechley.com/) and the nice folks at [Wonderful Idea Co](https://wonderfulidea.co/). Leah recommended the book [Turtle Geometry
+The Computer as a Medium for Exploring Mathematics](https://mitpress.mit.edu/books/turtle-geometry) and after checking it out from the library I spent some time recreating programs from the book. There is a lot to explore. 
+When teaching turtle geometry to students you can use both text based coding and block based coding. I think LOGO provides a forgiving introduction to text based coding so it can be used to start younger students with it. There are not many intermediate text based platforms (there is python and javascript) so if you want quick access to files for making things block based is the answer. I think once some basic concepts have been established turtle geometry can be platform independent. 
+### Inspiration and Resources:
+* https://turtleacademy.com/
+* https://turtle.sugarlabs.org/
+* http://www.beetleblocks.com/run/
 
 ## Sound Makers- Handmade Music
 Music can be found in strange places. In this class we will go in a quest to find it by working on several sound making projects, both analog and digital. We will make simple instruments like thumb pianos and slide whistles, experiment with amplified sound and sound synthesis and look into the science of music making.  
