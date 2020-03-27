@@ -1,1 +1,1 @@
-HOME
+[HOME](https://github.com/holasciarts/steam-classes/wiki)
