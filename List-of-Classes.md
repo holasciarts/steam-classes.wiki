@@ -1,9 +1,5 @@
 This is a list of classes we have offered at the HOLA Sci-Arts department during the last few years.
 
-## Title
-### Class Description:
-### Teacher Notes:
-### Inspiration and Resources:
 
 
 
@@ -150,3 +146,12 @@ respond to the real world.(MS)
 This class will serve as an introduction in to digital media. Students will 
 be able to work within Photoshop and Illustrator
 content using both programs.
+
+
+
+
+Template:
+## Title
+### Class Description:
+### Teacher Notes:
+### Inspiration and Resources:
