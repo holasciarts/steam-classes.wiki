@@ -7,7 +7,7 @@ This is a list of classes we have offered at the HOLA Sci-Arts department during
 ### Class Description:
 This class will be an exploration of the visual arts with computer programming. Students will learn computer science concepts with the instant gratification of visual feedback using a beginner friendly platform called Processing. The projects will focus on animations, manipulating color and using math in a playful way. 
 ### Teacher Notes:
-The [p5.js](https://p5js.org/) web editor is the most versatile platform to use since you can work with chromebooks or desktop machines. In order to structure the class I refer to the order followed by Daniel Shiffman in his Coding Train youtube [playlist for learning p5.js](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA). In fact I highly recommend watching Dan's videos as a way to psyche yourself up to give a class, his energy is wonderful and contagious. 
+The [p5.js](https://p5js.org/) web editor is one of the most versatile platforms to use since you can work with chromebooks or desktop machines. In order to structure the class I refer to the order followed by Daniel Shiffman in his Coding Train youtube [playlist for learning p5.js](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA). In fact I highly recommend watching Dan's videos as a way to psyche yourself up to give a class, his energy is wonderful and contagious. 
 Also, I often make it a point to read the [p5.js community statement](https://p5js.org/community/) out loud to students (or have them read it) as it sets a nice tone and serves as an introduction to the values of open source software and collaboration.
 
 ### Inspiration and Resources:
@@ -25,14 +25,29 @@ Geometry can be fun if you add some turtles. In this class students will learn t
 I was one of those people that used to think that turtle geometry was for kids, but I gained a fair amount of respect for it after taking a professional development workshop with [Leah Buechley](http://leahbuechley.com/) and the nice folks at [Wonderful Idea Co](https://wonderfulidea.co/). Leah recommended the book [Turtle Geometry
 The Computer as a Medium for Exploring Mathematics](https://mitpress.mit.edu/books/turtle-geometry) and after checking it out from the library I spent some time recreating programs from the book. There is a lot to explore. 
 When teaching turtle geometry to students you can use both text based coding and block based coding. I think LOGO provides a forgiving introduction to text based coding so it can be used to start younger students with it. There are not many intermediate text based platforms (there is python and javascript) so if you want quick access to files for making things block based is the answer. I think once some basic concepts have been established turtle geometry can be platform independent. 
+
+If you are familiar with Minecraft an interesting activity is to have students use the [turtle graphics block](https://www.computercraft.info/wiki/Turtle) to create 3 dimensional objects inside minecraft. 
+
+Other activities to do with student made designs are:
+* Printing turtle art with a regular printer using student designs.
+* Using a vinyl cutter as a plotter (with a pen attachment) to draw the designs
+* Using a vinyl cutter to make stickers
+* Using a vinyl cutter to make T-shirts with iron-on material
+* 3D printing student designs
+* Using a CNC machine to carve and cut student designs
+* Embroider designs with an embroidery machine (using turtlestich)
+
+
 ### Inspiration and Resources:
-* https://turtleacademy.com/
-* https://turtle.sugarlabs.org/
-* http://www.beetleblocks.com/run/
+* https://turtleacademy.com/ - Uses LOGO programming language
+* https://turtle.sugarlabs.org/ - Block based, can export SVG
+* http://www.beetleblocks.com/run/ - Block based, can export SVG and STL for 3D printing
+* https://turtletoy.net/turtle/new - Minimalist JavaScript implementation
+* https://www.turtlestitch.org/ - Block based, for use with embroidery machines
+
 
 ## Sound Makers- Handmade Music
 Music can be found in strange places. In this class we will go in a quest to find it by working on several sound making projects, both analog and digital. We will make simple instruments like thumb pianos and slide whistles, experiment with amplified sound and sound synthesis and look into the science of music making.  
-
 
 ## What's inside?
 Taking things apart can be a fun way of figuring out how they work. In this class we'll take things apart using the right tools and a safe approach. We'll take apart appliances, toys and tools and we'll discuss how things are put together, what tools to use and what are the different electronic and mechanical components. We'll keep an eye out for components that can be used for other projects and learn about safely disposing of the parts we can't use.
