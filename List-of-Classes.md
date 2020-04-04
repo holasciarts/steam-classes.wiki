@@ -49,6 +49,10 @@ Other activities to do with student made designs are:
 ## Sound Makers- Handmade Music
 Music can be found in strange places. In this class we will go in a quest to find it by working on several sound making projects, both analog and digital. We will make simple instruments like thumb pianos and slide whistles, experiment with amplified sound and sound synthesis and look into the science of music making.  
 
+### Teacher Notes:
+
+### Inspiration and Resources:
+
 ## What's inside?
 Taking things apart can be a fun way of figuring out how they work. In this class we'll take things apart using the right tools and a safe approach. We'll take apart appliances, toys and tools and we'll discuss how things are put together, what tools to use and what are the different electronic and mechanical components. We'll keep an eye out for components that can be used for other projects and learn about safely disposing of the parts we can't use.
 
