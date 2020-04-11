@@ -44,14 +44,26 @@ Other activities to do with student made designs are:
 * http://www.beetleblocks.com/run/ - Block based, can export SVG and STL for 3D printing
 * https://turtletoy.net/turtle/new - Minimalist JavaScript implementation
 * https://www.turtlestitch.org/ - Block based, for use with embroidery machines
+* http://compform.net/turtles/ - A helpful article on using p5.js for turtle graphics with prompts and examples.
 
 
 ## Sound Makers- Handmade Music
+
+### Class Description:
 Music can be found in strange places. In this class we will go in a quest to find it by working on several sound making projects, both analog and digital. We will make simple instruments like thumb pianos and slide whistles, experiment with amplified sound and sound synthesis and look into the science of music making.  
 
 ### Teacher Notes:
+This class was a collection of small projects that took 2 or 3 sessions each to complete. For this class we created a spreadsheet and collected all the instruments the students knew about, then at the beginning of every session we added new instruments, either provided by the students or the instructors. We found examples on youTube to hear and see the each instrument or sound making device. There are many hands-on sound making projects you can search online, we built our own design for a [thumb piano](https://github.com/holasciarts/steam-classes/wiki/Thumb-Piano) and a [kazoo}(https://github.com/holasciarts/steam-classes/wiki/Kazoo), a [rubber band harmonica](https://www.instructables.com/id/Rubber-Band-Harmonica/) and played with [homemade contact microphones](https://www.instructables.com/id/Make-a-Contact-Microphone/). On the software side of things we explored [Ableton's interactive website](https://learningsynths.ableton.com/) for learning about music synthesis, used the block based web app by sugar labs [MusicBlocks](https://musicblocks.sugarlabs.org/) and played with the [chrome music experiments](https://musiclab.chromeexperiments.com/)
+
 
 ### Inspiration and Resources:
+
+Besides the links previously mentioned I would recommend checking out:
+* Ranjit Bhatnagar's [instrument a day project](https://www.npr.org/2009/03/07/101542817/an-instrument-a-day-crafted-by-hand)
+* Ableton's [Learning Music interactive site](https://learningmusic.ableton.com/)
+* Bruce Yeany's [slide whistle series](https://youtu.be/2-A2_A_k2fE) on youTube
+* This [15 minute video](https://youtu.be/4d89S-jOsfY) on the history of the drum machine
+
 
 ## What's inside?
 Taking things apart can be a fun way of figuring out how they work. In this class we'll take things apart using the right tools and a safe approach. We'll take apart appliances, toys and tools and we'll discuss how things are put together, what tools to use and what are the different electronic and mechanical components. We'll keep an eye out for components that can be used for other projects and learn about safely disposing of the parts we can't use.
