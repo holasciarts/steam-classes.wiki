@@ -47,7 +47,7 @@ Other activities to do with student made designs are:
 * http://compform.net/turtles/ - A helpful article on using p5.js for turtle graphics with prompts and examples.
 
 
-## Sound Makers- Handmade Music
+## Sound Makers - Handmade Music
 
 ### Class Description:
 Music can be found in strange places. In this class we will go in a quest to find it by working on several sound making projects, both analog and digital. We will make simple instruments like thumb pianos and slide whistles, experiment with amplified sound and sound synthesis and look into the science of music making.  
@@ -58,7 +58,7 @@ This class was a collection of small projects that took 2 or 3 sessions each to 
 
 ### Inspiration and Resources:
 
-Besides the links previously mentioned I would recommend checking out:
+Besides the links previously mentioned I would recommend checking out the following:
 * Ranjit Bhatnagar's [instrument a day project](https://www.npr.org/2009/03/07/101542817/an-instrument-a-day-crafted-by-hand)
 * Ableton's [Learning Music interactive site](https://learningmusic.ableton.com/)
 * Bruce Yeany's [slide whistle series](https://youtu.be/2-A2_A_k2fE) on youTube
@@ -66,10 +66,30 @@ Besides the links previously mentioned I would recommend checking out:
 
 
 ## What's inside?
+
+### Class Description:
+
 Taking things apart can be a fun way of figuring out how they work. In this class we'll take things apart using the right tools and a safe approach. We'll take apart appliances, toys and tools and we'll discuss how things are put together, what tools to use and what are the different electronic and mechanical components. We'll keep an eye out for components that can be used for other projects and learn about safely disposing of the parts we can't use.
 
+### Teacher Notes:
+As a lifelong tinkerer and explorer of the innards of things this was one of the most fun classes I've had. I conducted it in a very unstructured manner which consisted on a pile of junk, some tools, and some safety gear (eye protection in particular). I placed a selection of objects on the table and let each student pick anything that they wanted. I mostly offered hints on how to use particular tools and how not to get hurt while opening certain devices. At the end of each class I would separate components that seemed interesting and flag others for proper disposal. A couple of activities that came from this were playing with DC motors and batteries and using heat sinks as musical instruments (they work particularly well with a [contact microphone](https://www.instructables.com/id/Make-a-Contact-Microphone/). A lot of students were thrilled by the opportunity to break into things that seemed otherwise forbidden. We disassembled computers, computer monitors, printers, cellphones, a blender, some tape recorders, digital cameras, etc. 
+
+### Inspiration and Resources:
+* [AvE's videos](https://www.youtube.com/user/arduinoversusevil) are treasures of disassembly information and entertainment. Watch for your own information and perhaps screen for language if you are going to show them to students, his commentary is quite colorful.
+* Matthias Wandel on [harvesting parts from a printer video](https://www.youtube.com/watch?v=mMcTFUJYMGI)
+* [Dina Amin](https://www.dinaaamin.com/) is an artist that takes common objects apart and makes [stop motion animations](https://www.youtube.com/watch?v=MPBTxc3HaxE) with the components. Worth showing students and using as a prompt for what's is possible with discarded materials
+
 ## Design For making
+
+### Class Description:
 This class will give students the skills they need to turn their ideas into digital designs. Students will get familiar with vector drawing software and other digital tools. Towards the end of the class we'll explore ways of turning these digital designs into tangible objects using the vinyl cuter, CNC machine or 3D printer.
+
+### Teacher Notes:
+
+### Inspiration and Resources:
+* [The Bézier Game](https://bezier.method.ac/) is a great introduction to the much reviled pen tool. Make sure to see the creator's page for other useful resources like the [boolean game](https://boolean.method.ac/) and barebones web-based [vector editor](https://editor.method.ac/) 
+
+
 
 ## code.play
 This class will be an exploration of the visual arts with computer programming. Students will learn computer science concepts with the instant gratification of visual feedback using a beginner friendly platform called Processing. The projects will focus on animations, manipulating color and using math in a playful way. 
