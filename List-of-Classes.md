@@ -1,8 +1,5 @@
 This is a list of classes we have offered at the HOLA Sci-Arts department during the last few years.
 
-
-
-
 ## Creative Coding with JavaScript
 ### Class Description:
 This class will be an exploration of the visual arts with computer programming. Students will learn computer science concepts with the instant gratification of visual feedback using a beginner friendly platform called Processing. The projects will focus on animations, manipulating color and using math in a playful way. 
@@ -53,7 +50,9 @@ Other activities to do with student made designs are:
 Music can be found in strange places. In this class we will go in a quest to find it by working on several sound making projects, both analog and digital. We will make simple instruments like thumb pianos and slide whistles, experiment with amplified sound and sound synthesis and look into the science of music making.  
 
 ### Teacher Notes:
-This class was a collection of small projects that took 2 or 3 sessions each to complete. For this class we created a spreadsheet and collected all the instruments the students knew about, then at the beginning of every session we added new instruments, either provided by the students or the instructors. We found examples on youTube to hear and see the each instrument or sound making device. There are many hands-on sound making projects you can search online, we built our own design for a [thumb piano](https://github.com/holasciarts/steam-classes/wiki/Thumb-Piano) and a [kazoo}(https://github.com/holasciarts/steam-classes/wiki/Kazoo), a [rubber band harmonica](https://www.instructables.com/id/Rubber-Band-Harmonica/) and played with [homemade contact microphones](https://www.instructables.com/id/Make-a-Contact-Microphone/). On the software side of things we explored [Ableton's interactive website](https://learningsynths.ableton.com/) for learning about music synthesis, used the block based web app by sugar labs [MusicBlocks](https://musicblocks.sugarlabs.org/) and played with the [chrome music experiments](https://musiclab.chromeexperiments.com/)
+This class was a collection of small projects that took 2 or 3 sessions each to complete. For this class we created a spreadsheet and collected all the instruments the students knew about, then at the beginning of every session we added new instruments, either provided by the students or the instructors. We found examples on youTube to hear and see each instrument or sound making device. There are many hands-on sound making projects you can search online, we built our own design for a [thumb piano](https://github.com/holasciarts/steam-classes/wiki/Thumb-Piano) and a [kazoo}(https://github.com/holasciarts/steam-classes/wiki/Kazoo), a [rubber band harmonica](https://www.instructables.com/id/Rubber-Band-Harmonica/) and played with [homemade contact microphones](https://www.instructables.com/id/Make-a-Contact-Microphone/). 
+
+On the software side of things we explored [Ableton's interactive website](https://learningsynths.ableton.com/) for learning about music synthesis, used the block based web app by sugar labs [MusicBlocks](https://musicblocks.sugarlabs.org/) and played with the [chrome music experiments](https://musiclab.chromeexperiments.com/)
 
 
 ### Inspiration and Resources:
@@ -72,7 +71,7 @@ Besides the links previously mentioned I would recommend checking out the follow
 Taking things apart can be a fun way of figuring out how they work. In this class we'll take things apart using the right tools and a safe approach. We'll take apart appliances, toys and tools and we'll discuss how things are put together, what tools to use and what are the different electronic and mechanical components. We'll keep an eye out for components that can be used for other projects and learn about safely disposing of the parts we can't use.
 
 ### Teacher Notes:
-As a lifelong tinkerer and explorer of the innards of things this was one of the most fun classes I've had. I conducted it in a very unstructured manner which consisted on a pile of junk, some tools, and some safety gear (eye protection in particular). I placed a selection of objects on the table and let each student pick anything that they wanted. I mostly offered hints on how to use particular tools and how not to get hurt while opening certain devices. At the end of each class I would separate components that seemed interesting and flag others for proper disposal. A couple of activities that came from this were playing with DC motors and batteries and using heat sinks as musical instruments (they work particularly well with a [contact microphone](https://www.instructables.com/id/Make-a-Contact-Microphone/). A lot of students were thrilled by the opportunity to break into things that seemed otherwise forbidden. We disassembled computers, computer monitors, printers, cellphones, a blender, some tape recorders, digital cameras, etc. 
+As a lifelong tinkerer and explorer of the innards of things this was one of the most fun classes I've facilitated. I did it in a very unstructured manner which consisted on a pile of junk, some tools, and some safety gear (eye protection in particular). I placed a selection of objects on the table and let each student pick anything that they wanted. I mostly offered hints on how to use particular tools and how not to get hurt while opening certain devices. At the end of each class I would separate components that seemed interesting and flag others for proper disposal. A couple of activities that came from this were playing with DC motors and batteries and using heat sinks as musical instruments (they work particularly well with a [contact microphone](https://www.instructables.com/id/Make-a-Contact-Microphone/). A lot of students were thrilled by the opportunity to break into things that seemed otherwise forbidden. We disassembled computers, computer monitors, printers, cellphones, a blender, some tape recorders, digital cameras, etc. 
 
 ### Inspiration and Resources:
 * [AvE's videos](https://www.youtube.com/user/arduinoversusevil) are treasures of disassembly information and entertainment. Watch for your own information and perhaps screen for language if you are going to show them to students, his commentary is quite colorful.
@@ -85,18 +84,35 @@ As a lifelong tinkerer and explorer of the innards of things this was one of the
 This class will give students the skills they need to turn their ideas into digital designs. Students will get familiar with vector drawing software and other digital tools. Towards the end of the class we'll explore ways of turning these digital designs into tangible objects using the vinyl cuter, CNC machine or 3D printer.
 
 ### Teacher Notes:
+For this class I chose Adobe Illustrator as a platform because it's so commonly used and we had access at the time. I think some students would benefit from a simpler platform (our friend John Umekubo [recommends Gravit Designer](https://johnumekubo.com/2020/02/10/gravit-designer-a-great-vector-graphics-program-for-kids/)). 
+For the class I focused on a few core skills: manipulating objects (moving, scaling, rotating), aligning objects (both to each other and to the canvas or art-board), and performing boolean operations. 
+We practiced these core skills on both Illustrator and Tinkercad. Two related exercises I found helpful both on 2D and 3D platforms was to construct sets of [tetrominoes](https://en.wikipedia.org/wiki/Tetromino) using a simple square as the base unit and moving it around with snapping turned on at the appropriate size. For the 3D version the exercise consists on making a set of [soma cubes](https://en.wikipedia.org/wiki/Soma_cube). 
 
 ### Inspiration and Resources:
 * [The Bézier Game](https://bezier.method.ac/) is a great introduction to the much reviled pen tool. Make sure to see the creator's page for other useful resources like the [boolean game](https://boolean.method.ac/) and barebones web-based [vector editor](https://editor.method.ac/) 
 
 
-
 ## code.play
+
+### Class Description:
 This class will be an exploration of the visual arts with computer programming. Students will learn computer science concepts with the instant gratification of visual feedback using a beginner friendly platform called Processing. The projects will focus on animations, manipulating color and using math in a playful way. 
 
+### Teacher Notes: 
+See the "Creative Coding with JavaScript" description above for more related notes. Code.play was a version of this class geared towards middle school students. I introduced more exercises where the goal was to tweak existing parameters to see the results. I did this by providing functional sketches on p5.js and asking students to change numbers and operations to see the what would happen without fear of breaking things. The intention was to focus more closely on tinkering rather than having to create things from scratch as the latter creates a bigger barrier to entry. 
+
 ## Make it walk
+
+### Class Description:
 The projects in this class will explore the ways in which we can make robots move around. Students will learn how to wire, and program a tiny computer that can control motors and other electronic components, and will build their own walking, crawling and rolling bots inspired by terrestrial animals.
 In this class, students will explore locomotion by building robots that can move around without using wheels. Instead, we will tinker with simple machines that can crawl, walk or roll, and are connected to a small computer. Students will learn to write basic code to control motors, lights and other electronic components.
+
+### Teacher Notes: 
+For this class we chose to work with the BBC micro:bit as the controller for servo motors. The micro:bit makes life easier by providing an easy block-based programming platform, but it's not ideal on it's own when you connect more than one servo to a single board. The device works with 3.3 volt logic and common hobby servos do better with a 5 volt power supply, some servos will behave erratically if you provide only 3.3 volts. You can get around this problem by providing a separate source of power for your servos or by using a motor driver add-on board. 
+The basic walking project for this class is the [inchworm](https://makecode.microbit.org/projects/inchworm). This project uses a single servo, some wire, cardboard, and tape to construct a crawling robot. All the construction for this class was using similar materials and hot glue. Servos can be saved by covering them with masking tape before hot gluing them to surfaces. 
+
+### Inspiration and Resources:
+* [Ryan Jenkins](https://youtu.be/KCmYfRvIjgI) on using the microbit for tinkering projects
+* [Inchworm on Adafruit](https://learn.adafruit.com/Cardboard-Robot-Inchworm?view=all) using a circuit playground. 
 
 ## Paper Engineering
 Paper is amazing stuff. It's easy to work with, and it can be stiff and strong, or light and springy. And you can build moving mechanisms and structures with it. In this class, we will explore engineering concepts by making things with paper: including folding techniques, 3-dimensional structures, pop-ups and origami robots.
